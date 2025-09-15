@@ -5,10 +5,3 @@ services:
     plan: free
     autoDeploy: true
     healthCheckPath: /
-    disk:
-      name: data
-      mountPath: /app/data
-      sizeGB: 1
-    envVars:
-      - key: DATABASE_URL
-        value: sqlite:////app/data/app.db
