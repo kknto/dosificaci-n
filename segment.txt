@@ -1,0 +1,18 @@
+            d = cast(Dict[str, Any], materials["agregado_fino_1"])
+        elif k == "agregado_fino_2":
+            d = cast(Dict[str, Any], materials["agregado_fino_2"])
+        elif k == "aditivo_1":
+            d = cast(Dict[str, Any], materials["aditivo_1"])
+        elif k == "aditivo_2":
+            d = cast(Dict[str, Any], materials["aditivo_2"])
+        else:  # aditivo_3
+            d = cast(Dict[str, Any], materials["aditivo_3"])
+        row = {
+            "Material": material_label(k),
+            "Marca": d.get("marca", ""),
+            "Tipo": d.get("tipo", ""),
+            "TMA (mm)": d.get("tma_mm", ""),
+            "Absorción (%)": d.get("absorcion_pct", ""),
+            "Humedad (%)": d.get("humedad_pct", ""),
+        }
+        if k == "cemento":
